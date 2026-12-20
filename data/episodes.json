@@ -9,7 +9,37 @@
     "spotifyUrl": "https://open.spotify.com/episode/6POsOYf99gvGZafq89GUZj",
     "duree": "7 min 42",
     "auteurs": "Maël & Marin",
-    "pochette": "images/pochettes/de-la-fusee-au-filament-a5f05e.jpg"
+    "pochette": "images/pochettes/de-la-fusee-au-filament-a5f05e.jpg",
+    "slides": [
+      {
+        "src": "images/slides/de-la-fusee-au-filament/01-6dc109.jpg",
+        "legende": "Couverture « Double M · Épisode #005 : De la fusée au filament »"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/02-d0f8c3.jpg",
+        "legende": "Au programme : les 4 chroniques de l’épisode"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/03-f86e53.jpg",
+        "legende": "Chronique 1 : Est-ce qu’envoyer des fusées dans l’espace, c’est raisonnable ? (par Marin)"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/04-e09895.jpg",
+        "legende": "Chronique 2 : Qu’est-ce qu’il ne faut pas faire pour entrer dans le sujet sensible de l’impression 3D (par Maël)"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/05-9f7423.jpg",
+        "legende": "Chronique 3 : Les imprimantes 3D (par Maël)"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/06-07524e.jpg",
+        "legende": "Chronique 4 : Le téléphone avec des gobelets et du fil de pêche (par Marin)"
+      },
+      {
+        "src": "images/slides/de-la-fusee-au-filament/07-82410d.jpg",
+        "legende": "Fin : « Merci de nous avoir écoutés ! », laissez-nous des étoiles sur Spotify"
+      }
+    ]
   },
   {
     "id": "on-a-ouvert-les-telephones-marin-a-dompte-minecraft",
